@@ -1,0 +1,58 @@
+html {
+	font-size: 17px;
+}
+
+.social-bar {
+	position: fixed;
+	right: 0;
+	top: 55%;
+	font-size: 2.5rem;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	z-index: 100;
+}
+
+.icon {
+	color: white;
+	text-decoration: none;
+	padding: .7rem; 
+	display: flex;
+	transition: all .5s;
+}
+
+
+
+.fa-facebook-f {
+	background: #07092b;
+}
+
+.fa-x-twitter {
+	background: #07092b;
+}
+
+.fa-tiktok {
+	background: #07092b;
+}
+
+.fa-instagram {
+	background: #07092b;
+}
+
+.icon-whatsapp {
+	background: #25D366;
+}
+
+.icon:first-child {
+	border-radius: 1rem 0 0 0;
+}
+
+.icon:last-child {
+	border-radius: 0 0 0 1rem;
+}
+
+.icon:hover {
+	padding-right: 3rem;
+	border-radius: 1rem 0 0 1rem;
+	box-shadow: 0 0 .5rem rgba(0, 0, 0, 0.42);
+}
